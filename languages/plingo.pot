@@ -1,0 +1,136 @@
+# Translations template for plingo.
+# Copyright (C) 2026 PlinGO
+# This file is distributed under the same license as the plingo
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: plingo 1.0.8\n"
+"Report-Msgid-Bugs-To: https://plingo.ro/contact/\n"
+"POT-Creation-Date: 2026-12-08 04:50+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid ""
+"Live product information from PlinGO. Loading the widget connects your "
+"browser to plingo.ro."
+msgstr ""
+
+msgid "Load PlinGO widget"
+msgstr ""
+
+msgid "Visit PlinGO"
+msgstr ""
+
+msgid "PlinGO privacy policy"
+msgstr ""
+
+msgid "Configure"
+msgstr ""
+
+msgid "Add product information, price history and collections to your articles."
+msgstr ""
+
+msgid "Shortcode generator"
+msgstr ""
+
+msgid "Widget type"
+msgstr ""
+
+msgid "Product card"
+msgstr ""
+
+msgid "Price history"
+msgstr ""
+
+msgid "Product collection"
+msgstr ""
+
+msgid "Product ID"
+msgstr ""
+
+msgid "Copy the numeric ID from the widget code on the PlinGO product page."
+msgstr ""
+
+msgid "Collection"
+msgstr ""
+
+msgid "Generate shortcode"
+msgstr ""
+
+msgid "Generated shortcode"
+msgstr ""
+
+msgid "Copy the code into a Shortcode block in your article."
+msgstr ""
+
+msgid "Enter a valid product ID."
+msgstr ""
+
+msgid "Installation and usage"
+msgstr ""
+
+msgid "Select a widget and generate a shortcode."
+msgstr ""
+
+msgid "Paste it into a Shortcode block in an article, then preview and publish."
+msgstr ""
+
+msgid ""
+"Visitors choose whether to load the live widget. A link remains available "
+"when the widget cannot load."
+msgstr ""
+
+msgid "External service and privacy"
+msgstr ""
+
+msgid ""
+"Live widgets use the PlinGO service in a sandboxed frame only after a "
+"visitor clicks Load. No credentials or API keys are required. The service "
+"receives normal web request information, such as IP address and the "
+"requested widget."
+msgstr ""
+
+msgid "Open PlinGO"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Terms of service"
+msgstr ""
+
+msgid "New products"
+msgstr ""
+
+msgid "Price drops"
+msgstr ""
+
+msgid "30-day observed lows"
+msgstr ""
+
+msgid "90-day observed lows"
+msgstr ""
+
+msgid "365-day observed lows"
+msgstr ""
+
+msgid "Price drops in the last 24 hours"
+msgstr ""
+
+msgid "Back in stock"
+msgstr ""
+
+msgid "Active promotions"
+msgstr ""
+
+msgid "Reload PlinGO widget"
+msgstr ""
+
